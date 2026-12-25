@@ -11,3 +11,4 @@
 - **EZ-Flash Omega Definitive Edition (GBA) & Junior (GB/GBC):** Format microSD to `FAT32`, copy `ezkernel.bin` to root, and place `.gba`/`.gbc`/`.gb` dumps into folders (`Roms/GBA/`, `Roms/GBC/`).
 - **Krikzz EverDrive (`FXPAK Pro`, `EverDrive 64 X7`, `Mega EverDrive Pro`, `EverDrive N8 Pro`):** Place each cart's official OS folder (`SD2SNES/`, `ED64/`, `MEGA/`, `EDN8/`) on a `FAT32` microSD card alongside your clean No-Intro ROM sets.
 
+
