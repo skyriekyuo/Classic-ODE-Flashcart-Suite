@@ -1,3 +1,13 @@
+# Classic-ODE-Flashcart-Suite
+
+> **Classic console ODE and flashcart directory builder for Dreamcast, Saturn, PS1, GBA, and DS.**
+
+- **Live Multi-Theme Web Portal:** [https://skyriekyuo.github.io/Classic-ODE-Flashcart-Suite/](https://skyriekyuo.github.io/Classic-ODE-Flashcart-Suite/)
+- **Step-by-Step Setup Guide:** [STEP_BY_STEP_GUIDE.md](./STEP_BY_STEP_GUIDE.md)
+- **Included UI Themes:** iOS Dark Glass | Sunset Aqua | J.A.R.V.I.S. Spatial | Ubuntu Linux | AquaBlue 3DS
+
+---
+
 ![CLASSIC ODE & FLASHCART Banner](assets/banner.svg)
 
 # Classic-ODE-Flashcart-Suite
